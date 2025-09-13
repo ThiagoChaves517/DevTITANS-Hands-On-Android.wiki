@@ -10,7 +10,7 @@
 ## Introdução
 Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. O projeto consite no desenvolvimento em Kotlin + Jetpack Compose do App PlainText para o `Android OS Mobile` aplicando na implementação a arquitetura MVVM - Model, View, ViewModel.
 
-## ![Ícone de App](https://img.icons8.com/metro/26/android.png) PlainText App
+## <a id="plaintext-app"></a>![Ícone de App](https://img.icons8.com/metro/26/android.png) PlainText App
 
 ***
 É um App de gerenciamento de senha. Ele é composto por 4 Telas:
