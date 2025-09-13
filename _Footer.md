@@ -45,10 +45,10 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Adicionar a função de navegação para o destino Preferences (AppState).
 * _**3.3 - Preferencias Composable**_: Completar o composable com as chamadas ao viewModel para alterar login, senha e o switch preencha.
 
-### **Desenvolvedor 02**
+### **Thiago Pereira Lopes Chaves**
 
-* _**Task 01**_: descriçao 01.
 * _**Task 02**_: descriçao 02.
+* _**6.1 - List ViewModel**_: Preencha a classe ListViewModel adicionando o passwordDBStore como parametro na classe e chame seus metodos para obter os dados do banco de dados e atribuir para o estado local (listViewState).
 
 ### **Desenvolvedor 03**
 
