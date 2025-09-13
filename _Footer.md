@@ -48,9 +48,9 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 ### **Thiago Pereira Lopes Chaves**
 
 * _**6.1 - List ViewModel**_: 
- * Preencher a classe ListViewModel adicionando o passwordDBStore como parametro na classe
- * Chamar seus metodos para obter os dados do banco de dados
- * Atribuir para o estado local (listViewState).
+  * Preencher a classe ListViewModel adicionando o passwordDBStore como parametro na classe
+  * Chamar seus metodos para obter os dados do banco de dados
+  * Atribuir para o estado local (listViewState).
 
 ### **Desenvolvedor 03**
 
