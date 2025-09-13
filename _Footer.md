@@ -47,7 +47,6 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Thiago Pereira Lopes Chaves**
 
-* _**Task 02**_: descriçao 02.
 * _**6.1 - List ViewModel**_: Preencha a classe ListViewModel adicionando o passwordDBStore como parametro na classe e chame seus metodos para obter os dados do banco de dados e atribuir para o estado local (listViewState).
 
 ### **Desenvolvedor 03**
