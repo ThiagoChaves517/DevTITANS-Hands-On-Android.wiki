@@ -45,11 +45,29 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Adicionar a função de navegação para o destino Preferences (AppState).
 * _**3.3 - Preferencias Composable**_: Completar o composable com as chamadas ao viewModel para alterar login, senha e o switch preencha.
 
-### **Desenvolvedor Seguinte**
+### **Desenvolvedor 02**
 
 * _**Task 01**_: descriçao 01.
 * _**Task 02**_: descriçao 02.
 
+### **Desenvolvedor 03**
 
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
+
+### **Desenvolvedor 04**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
+
+### **Desenvolvedor 05**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
+
+### **Desenvolvedor 06**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
 ---
 
