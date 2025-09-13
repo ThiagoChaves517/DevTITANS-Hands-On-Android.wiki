@@ -32,7 +32,7 @@ Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. 
 Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 
-<img width="48" height="48" src="https://img.icons8.com/color/64/badge.png" alt="badge"/>
+<img width="64" height="64" src="https://img.icons8.com/color/64/badge.png" alt="badge"/>
 
 ### **Carlos Bruno Oliveira Lopes**
 
