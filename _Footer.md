@@ -36,14 +36,19 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Carlos Bruno Oliveira Lopes**
 
-* _**2.1 - Login Screen Composable**_: Criar a função composable da tela de login;
-* _**2.2 - LoginScreen ViewModel**_: Criar um viewModel que salve os estados da LoginScreen;
-* _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences;
+* _**2.1 - Login Screen Composable**_: Criar a função composable da tela de login.
+* _**2.2 - LoginScreen ViewModel**_: Criar um viewModel que salve os estados da LoginScreen.
+* _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences.
 * _**3.2 - Preferencias Navegação**_: 
-   * Adicionar as entradas correspondentes para a tela de Preferences no NavHost, o objeto que representa o destino para Preferences na estrutura Screen (AppState) e a função de navegação para o destino Preferences (AppState);
- Adicione a função de navegação para o destino Preferences (AppState)
-* _**3.3 - Preferencias Composable**_:
+  * Adicionar as entradas correspondentes para a tela de Preferences no NavHost;  
+  * Adicionar o objeto que representa o destino para Preferences na estrutura Screen (AppState);
+  * Adicionar a função de navegação para o destino Preferences (AppState).
+* _**3.3 - Preferencias Composable**_: Completar o composable com as chamadas ao viewModel para alterar login, senha e o switch preencha.
 
+### **Desenvolvedor Seguinte**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
 
 
 ---
