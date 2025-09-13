@@ -23,7 +23,7 @@ Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. 
 3. **List Composable**: Tela para exibir uma lista de senhas cadastradas pelo usuário.
 4. **EditList Composable**: Tela para o cadastro de senhas.
 
-## <a id="contribuidores">![](https://img.icons8.com/material-sharp/24/conference-call.png) Contribuidores
+## <a id="contribuidores">![](https://img.icons8.com/ios-glyphs/24/conference--v1.png) Contribuidores
 ---
 Carlos Bruno
 
