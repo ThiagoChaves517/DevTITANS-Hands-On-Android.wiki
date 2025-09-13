@@ -1,5 +1,11 @@
 # **DevTitans Hands-on (![Ícone do Android](https://img.icons8.com/material-sharp/24/android-os.png) Android App)**
 ---
+## ![Ícone de Lista](https://img.icons8.com/tiny-glyph/16/list.png) índice de conteúdos
+
+* [Introdução](#Introdução)
+* [PlainText App](#plaintext-app)
+
+---
 
 ## Introdução
 Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. O projeto consite no desenvolvimento em Kotlin + Jetpack Compose do App PlainText para o `Android OS Mobile` aplicando na implementação a arquitetura MVVM - Model, View, ViewModel.
@@ -13,4 +19,7 @@ Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. 
 2. **Preferencias ViewModel**: Tela de Preferência e Configuração do App.
 3. **List Composable**: Tela para exibir uma lista de senhas cadastradas pelo usuário.
 4. **EditList Composable**: Tela para o cadastro de senhas.
+
+## Contribuidores
+---
 
