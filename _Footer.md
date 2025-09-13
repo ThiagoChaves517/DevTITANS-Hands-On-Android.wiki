@@ -8,7 +8,7 @@
 
 > [PlainText App](#plaintext-app)
 
-> [Contribuidores](#contribuidores)
+> [Desenvolvedores](#desenvolvedores)
 
 ---
 
@@ -28,9 +28,23 @@ Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. 
 
 ---
 
-## <a id="contribuidores">![](https://img.icons8.com/ios-glyphs/24/conference--v1.png) Contribuidores
+## <a id="desenvolvedores">![](https://img.icons8.com/ios-glyphs/24/conference--v1.png)  Desenvolvedores
+Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
-Carlos Bruno
+
+<img width="48" height="48" src="https://img.icons8.com/color/64/badge.png" alt="badge"/>
+
+### **Carlos Bruno Oliveira Lopes**
+
+* _**2.1 - Login Screen Composable**_: Criar a função composable da tela de login;
+* _**2.2 - LoginScreen ViewModel**_: Criar um viewModel que salve os estados da LoginScreen;
+* _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences;
+* _**3.2 - Preferencias Navegação**_: 
+   * Adicionar as entradas correspondentes para a tela de Preferences no NavHost, o objeto que representa o destino para Preferences na estrutura Screen (AppState) e a função de navegação para o destino Preferences (AppState);
+ Adicione a função de navegação para o destino Preferences (AppState)
+* _**3.3 - Preferencias Composable**_:
+
+
 
 ---
 
