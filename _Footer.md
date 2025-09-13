@@ -36,7 +36,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Carlos Bruno Oliveira Lopes**
 
-* _**[2.1 - Login Screen Composable](#)**_: Criar a função composable da tela de login.
+* _**[2.1 - Login Screen Composable](#2.1-‐-Login-Screen-Composablee)**_: Criar a função composable da tela de login.
 * _**2.2 - LoginScreen ViewModel**_: Criar um viewModel que salve os estados da LoginScreen.
 * _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences.
 * _**3.2 - Preferencias Navegação**_: 
