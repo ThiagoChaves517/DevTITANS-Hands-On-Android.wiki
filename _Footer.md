@@ -37,8 +37,14 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 ### **Carlos Bruno Oliveira Lopes**
 
 * _**[2.1 ‐ Login Screen Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/2.1-%E2%80%90-Login-Screen-Composable)**_: Criar a função composable da tela de login.
+  * Definir o layout do conteudo principal usando Column e Rows
+  * Definir um preview para Tela de Login
 * _**[2.2 - LoginScreen ViewModel](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/2.2-%E2%80%90-LoginScreen-ViewModel)**_: Criar um viewModel que salve os estados da LoginScreen.
+  * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
+  * Definir funções na viewModel que alteram os estados
 * _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences.
+  * Cria um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
+  * Definir funções na viewModel que alteram os estados permitindo salvar os valores atuais de senha e altera-los
 * _**3.2 - Preferencias Navegação**_: 
   * Adicionar as entradas correspondentes para a tela de Preferences no NavHost;  
   * Adicionar o objeto que representa o destino para Preferences na estrutura Screen (AppState);
