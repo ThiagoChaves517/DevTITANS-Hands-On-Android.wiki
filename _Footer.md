@@ -43,7 +43,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
   * Definir funções na viewModel que alteram os estados
 * _**3.1 - Preferencias ViewModel**_: Completar o viewModel que salve os estados de Preferences.
-  * Cria um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
+  * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
   * Definir funções na viewModel que alteram os estados permitindo salvar os valores atuais de senha e altera-los
 * _**3.2 - Preferencias Navegação**_: 
   * Adicionar as entradas correspondentes para a tela de Preferences no NavHost;  
