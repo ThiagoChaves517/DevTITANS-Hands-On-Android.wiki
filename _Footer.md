@@ -62,13 +62,19 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **William dos Santos Gomes**
 
-* _**7.1**_: 
+* _**7.1 - EditList Navegação**_: 
  * Adicionar as entradas correspondentes na EditList do NavHost;
  * Criar objeto que represente o destino do EditList na estrutura Screen;
  * Criar função de navegação para o EditList;
  * Criar botão Add + na EditList para adicionar uma nova senha, junto da mensagem "Adicionando nova senha"; 
  * Criar item em List que chame o EditList com a mensagem "Editar senha"
-* _**Task 02**_: descriçao 02.
+
+* _**5 - List Composable**_: 
+ * Criar Scaffold para montar a estrutura da tela
+ * Usar LazyColumn para exibir a lista
+ * Usar a função AddButton para adicionar no campo floatingActionButton do Scaffold
+ * Criar a função ListItem para exibir cada senha
+.
 
 ### **Desenvolvedor 04**
 
