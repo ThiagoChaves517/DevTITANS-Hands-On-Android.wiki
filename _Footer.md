@@ -55,6 +55,10 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 * _**7 - EditList Composable**_: 
   * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
+* _**6.2 - List Navegação**_: 
+  * Adicione as entradas correspondentes para a tela List no NavHost.
+  * Adicione o objeto que representa o destino para List na estrutura Screen (AppState)
+  * Adicione a função de navegação para o destino List (AppState)
 
 ### **William dos Santos Gomes**
 
