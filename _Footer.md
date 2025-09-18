@@ -56,9 +56,14 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 * _**7 - EditList Composable**_: 
   * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
 
-### **Desenvolvedor 03**
+### **William dos Santos Gomes**
 
-* _**Task 01**_: descriçao 01.
+* _**7.1**_: 
+ * Adicionar as entradas correspondentes na EditList do NavHost;
+ * Criar objeto que represente o destino do EditList na estrutura Screen;
+ * Criar função de navegação para o EditList;
+ * Criar botão Add + na EditList para adicionar uma nova senha, junto da mensagem "Adicionando nova senha"; 
+ * Criar item em List que chame o EditList com a mensagem "Editar senha"
 * _**Task 02**_: descriçao 02.
 
 ### **Desenvolvedor 04**
