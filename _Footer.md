@@ -76,10 +76,14 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Criar a função ListItem para exibir cada senha
 .
 
-### **Desenvolvedor 04**
+### **Maicon Dequicy de Souza Costa**
 
-* _**Task 01**_: descriçao 01.
-* _**Task 02**_: descriçao 02.
+* _**6 - Banco de Dados das Senhas**_: 
+  * Criação da tabela "passwords"
+  * Criação do DAO-Password
+  * Criação do Model Password
+  * Estruturação do repository DBStore e passagem dele como parâmetro do ListViewModel
+  * Estruturação do DIDataModule 
 
 ### **Desenvolvedor 05**
 
