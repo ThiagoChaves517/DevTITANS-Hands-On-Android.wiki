@@ -53,7 +53,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Thiago Pereira Lopes Chaves**
 
-* _**7 - EditList Composable**_: 
+* _**7 - [EditList Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/7-%E2%80%90-EditList-Composable)**_: 
   * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
 * _**6.2 - List Navegação**_: 
   * Adicione as entradas correspondentes para a tela List no NavHost.
