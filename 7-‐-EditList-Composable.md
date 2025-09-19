@@ -7,6 +7,10 @@ A seleção das Telas de Edição da Lista de Senhas é definida pela função r
 * Tela de Edição de Senha: Modifica as informações já existentes de uma certa senha (construida através dos composables EditPasswordScreen e EditPasswordContainer)
 * Tela de Adição de Senha: Adiciona uma nova senha à lista de senhas do gerenciador (construida através dos composables EditPasswordScreen e EditPasswordContainer)
 
-Cada tela possui os seguintes _inputs_: Nome, Usuário, Senha e Notas.
+Cada tela é constituída dos seguintes componentes:
+* CustomImageTextRow: Composable que representa uma linha com uma imagem e um texto.
+** Um componente gerador de Logo com um backgorund, logo e imagem.
+* EditInput: Entradas de texto para nome, usuário, senha e notas.
+* CustomButton: Botão customizável, aqui usar para salvar as entradas do usuário para a lista de senhas.
 
 
