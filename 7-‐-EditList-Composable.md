@@ -13,4 +13,123 @@ Cada tela é constituída dos seguintes componentes:
 * _**`EditInput`**_: Entradas de texto para nome, usuário, senha e notas.
 * _**`CustomButton`**_: Botão customizável, aqui usar para salvar as entradas do usuário para a lista de senhas.
 
+### Código: `fun EditList`
+```kotlin
+@Composable
+fun EditList(
+    args: Screen.EditList, // Argumento recebido pela navegação
+    navigateBack: () -> Unit,
+    viewModel: EditListViewModel = hiltViewModel()
+) {
+    // Verificamos se o ID é 0. Se for, consideramos que é uma nova senha.
+    // Esta é uma convenção comum.
+    val isNewPassword = args.password.id == 0
 
+    if (isNewPassword) {
+        // Se for uma nova senha, exibe a tela de adição de senha.
+        AddNewPasswordScreen(
+            onSaveClick = { passwordInfo ->
+                viewModel.savePassword(passwordInfo)
+                navigateBack()
+            },
+            navigateBack = navigateBack,
+            navigateToSettings = {}
+        )
+    } else {
+        // Se a senha já existir, mostramos a tela de edição, passando os dados.
+        EditPasswordScreen(
+            passwordInfo = args.password,
+            onSaveClick = { passwordInfo ->
+                viewModel.savePassword(passwordInfo)
+                navigateBack()
+            },
+            navigateBack = navigateBack,
+            navigateToSettings = {}
+        )
+    }
+}
+```
+### Código: `fun EditPasswordScreen`
+```kotlin
+@Composable
+fun EditPasswordScreen(
+    modifier: Modifier = Modifier,
+    passwordInfo: PasswordInfo,
+    onSaveClick: (PasswordInfo) -> Unit,
+    navigateBack: () -> Unit,
+    navigateToSettings: () -> Unit,
+) {
+    // Um estado para cada campo, inicializado com os valores da senha
+    var name by rememberSaveable { mutableStateOf(passwordInfo.name) }
+    var login by rememberSaveable { mutableStateOf(passwordInfo.login) }
+    var password by rememberSaveable { mutableStateOf(passwordInfo.password) }
+    var notes by rememberSaveable { mutableStateOf(passwordInfo.notes) }
+
+    Scaffold(
+        topBar = {
+            TopBarComponent(
+                navigateToSettings = navigateToSettings,
+                showAboutDialog = {},
+                isOnPreferencesScreen = false
+            )
+        },
+        containerColor = colorResource(id = R.color.background_container),
+        contentColor = colorResource(id = R.color.font_screen)
+    ) {
+        EditPasswordContainer(
+            modifier = modifier.padding(it),
+            passwordInfo = passwordInfo,
+            onSaveClick = onSaveClick,
+            name = name,
+            onNameChange = { name = it },
+            login = login,
+            onLoginChange = { login = it },
+            password = password,
+            onPasswordChange = { password = it },
+            notes = notes,
+            onNotesChange = { notes = it }
+        )
+    }
+}
+```
+### Código: `fun AddNewPasswordScreen`
+```kotlin
+@Composable
+fun AddNewPasswordScreen(
+    modifier: Modifier = Modifier,
+    onSaveClick: (PasswordInfo) -> Unit,
+    navigateBack: () -> Unit,
+    navigateToSettings: () -> Unit,
+) {
+    // Um estado para cada campo, inicializado com os valores da senha
+    var name by rememberSaveable { mutableStateOf("") }
+    var login by rememberSaveable { mutableStateOf("") }
+    var password by rememberSaveable { mutableStateOf("") }
+    var notes by rememberSaveable { mutableStateOf("") }
+
+    Scaffold(
+        topBar = {
+            TopBarComponent(
+                navigateToSettings = navigateToSettings,
+                showAboutDialog = {},
+                isOnPreferencesScreen = false
+            )
+        },
+        containerColor = colorResource(id = R.color.background_container),
+        contentColor = colorResource(id = R.color.font_screen)
+    ) {
+        AddNewPasswordContainer(
+            modifier = modifier.padding(it),
+            onSaveClick = onSaveClick,
+            name = name,
+            onNameChange = { name = it },
+            login = login,
+            onLoginChange = { login = it },
+            password = password,
+            onPasswordChange = { password = it },
+            notes = notes,
+            onNotesChange = { notes = it }
+        )
+    }
+}
+```
