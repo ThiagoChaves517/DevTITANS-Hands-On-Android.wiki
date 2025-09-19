@@ -40,20 +40,7 @@ data class PasswordInfo(
     val name: String,
     val login: String,
     val password: String,
-    val notes: String,
+    val notes: String
 ) : Parcelable
 
 fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)
-
-
-### 2. `PasswordDao` (DAO)
-**O que foi feito:**  
-- Criado o DAO `PasswordDao` para manipulação da tabela `passwords`.  
-- Herda de `BaseDao<Password>` para operações CRUD básicas.  
-- Adicionadas consultas específicas:  
-  - `getAllPasswords()` retorna um `Flow` com todas as senhas.  
-  - `getPasswordById(id)` retorna a senha correspondente ao `id`, ou `null` se não existir.  
-
-
-
-
