@@ -45,7 +45,6 @@ data class PasswordInfo(
 
 fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)
 
-
 ### 2. `PasswordDao` (DAO)
 **O que foi feito:**  
 - Criada a interface `PasswordDao` estendendo `BaseDao<Password>`.  
