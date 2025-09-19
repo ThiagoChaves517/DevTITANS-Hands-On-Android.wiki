@@ -85,7 +85,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Estruturação do repository DBStore e passagem dele como parâmetro do ListViewModel
   * Estruturação do DIDataModule 
 
-* _**6.1 - Banco de Dados das Senhas**_: 
+* _**6.1 - List ViewModel**_: 
   * Preenchimento da Classe ListViewModel e chamadas dos métodos de obtenção de dados do banco local.
   * Atribuição do estado local utilizando o listViewState.
 
