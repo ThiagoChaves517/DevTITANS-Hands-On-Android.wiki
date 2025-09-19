@@ -43,7 +43,7 @@ data class PasswordInfo(
     val notes: String,
 ) : Parcelable
 
-fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)´´´
+fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)
 
 
 ### 2. `PasswordDao` (DAO)
