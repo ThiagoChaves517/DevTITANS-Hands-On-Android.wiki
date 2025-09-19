@@ -5,7 +5,7 @@
 
 A seleção das Telas de Edição da Lista de Senhas é definida pela função router `EditList`, a qual redireciona para uma das seguintes telas: 
 * Tela de Edição de Senha: Modifica as informações já existentes de uma certa senha (construida através dos composables EditPasswordScreen e EditPasswordContainer)
-* Tela de Adição de Senha: Adiciona uma nova senha à lista de senhas do gerenciador (construida através dos composables EditPasswordScreen e EditPasswordContainer)
+* Tela de Adição de Senha: Adiciona uma nova senha à lista de senhas do gerenciador (construida através dos composables AddNewPasswordScreen e AddNewPasswordContainer)
 
 Cada tela é constituída dos seguintes componentes:
 * _**`CustomImageTextRow`**_: Composable que representa uma linha com uma imagem e um texto.
