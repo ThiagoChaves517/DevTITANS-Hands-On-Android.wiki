@@ -45,3 +45,24 @@ data class PasswordInfo(
 
 fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)
 
+### 2. `PasswordDao` (DAO)
+**O que foi feito:**  
+- Criada a interface `PasswordDao` estendendo `BaseDao<Password>`.  
+- Métodos implementados:  
+  - `getAllPasswords()` retorna um `Flow<List<Password>>` para observar mudanças no banco.  
+  - `getPasswordById(id: Int)` retorna uma senha específica pelo `id`.  
+- Anotada com `@Dao` para integração com Room e permite operações reativas e seguras no banco.  
+
+**Código:**
+```kotlin
+@Dao
+abstract class PasswordDao : BaseDao<Password> {
+    @Query("SELECT * FROM passwords")
+    abstract fun getAllPasswords(): Flow<List<Password>>
+
+    @Query("SELECT * FROM passwords WHERE id = :id")
+    abstract fun getPasswordById(id: Int): Password?
+}
+
+
+
