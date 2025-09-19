@@ -50,6 +50,10 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Adicionar o objeto que representa o destino para Preferences na estrutura Screen (AppState);
   * Adicionar a função de navegação para o destino Preferences (AppState).
 * _**[3.3 - Preferencias Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.3-%E2%80%90-Preferencias-Composable)**_: Completar o composable com as chamadas ao viewModel para alterar login, senha e o switch preencha.
+* _**[4 - Autenticação]()**_: Adicionar o recurso de login na Tela login e realizar a chamada da Tela Lista por meio da funções de navegação de telas.
+  * Criar uma função no ViewModel que verifica as credenciais no momento que o botão "Enviar" é apertado
+  * Exibir um Toast com a mensagem "Login/Senha invalidos" caso as credenciais não estejam certas
+  * Chamar a função de navegação para a tela "List" caso as credenciais estejam certas
 
 ### **Thiago Pereira Lopes Chaves**
 
