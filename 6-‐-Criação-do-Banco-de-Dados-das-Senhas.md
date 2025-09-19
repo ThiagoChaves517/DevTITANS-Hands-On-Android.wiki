@@ -9,15 +9,18 @@
 
 A construção do banco de dados de senhas foi concluída, com todas as camadas integradas e testadas.  
 
-### Componentes Implementados
+---
 
-* **`Password` (model)**  
-  - Representa a tabela `passwords` no banco de dados Room.  
-  - `PasswordInfo` é a versão serializável e Parcelable para transferir dados entre componentes.  
-  - Função de extensão `toPassword()` converte `PasswordInfo` em `Password` para salvar no banco.  
+## Componentes Implementados
 
-### Código
+### 1. `Password` (model)
+**O que foi feito:**  
+- Criada a entidade Room `Password` representando a tabela `passwords`.  
+- Campos: `id`, `name`, `login`, `password`, `notes`.  
+- `PasswordInfo` implementada como serializável e Parcelable para transporte de dados entre componentes.  
+- Função de extensão `toPassword()` adicionada para converter `PasswordInfo` em `Password` para salvar no banco.  
 
+**Código:**
 ```kotlin
 @Entity(tableName = "passwords")
 @Immutable
