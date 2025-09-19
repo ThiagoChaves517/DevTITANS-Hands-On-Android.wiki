@@ -45,7 +45,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 * _**[3.1 - Preferencias ViewModel](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.1-%E2%80%90-Preferencias-ViewModel)**_: Completar a implementação do viewModel que salve os estados de Preferences.
   * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
   * Definir funções na viewModel que alteram os estados permitindo salvar os valores atuais de senha e altera-los
-* _**3.2 - Preferencias Navegação**_: Ajustar a grafo de navegação do NavHost para acessar a tela de Configurações (Preferências).
+* _**[3.2 - Preferencias Navegação](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.2-%E2%80%90-Preferencias-Navega%C3%A7%C3%A3o)**_: Ajustar a grafo de navegação do NavHost para acessar a tela de Configurações (Preferências).
   * Adicionar as entradas correspondentes para a tela de Preferences no NavHost;  
   * Adicionar o objeto que representa o destino para Preferences na estrutura Screen (AppState);
   * Adicionar a função de navegação para o destino Preferences (AppState).
