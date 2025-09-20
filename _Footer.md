@@ -54,6 +54,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Criar uma função no ViewModel que verifica as credenciais no momento que o botão "Enviar" é apertado
   * Exibir um Toast com a mensagem "Login/Senha invalidos" caso as credenciais não estejam certas
   * Chamar a função de navegação para a tela "List" caso as credenciais estejam certas
+* _**5 - List Composable**_:  Suporte na implmentação da View List.
 
 ### **Thiago Pereira Lopes Chaves**
 
