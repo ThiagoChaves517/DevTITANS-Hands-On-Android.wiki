@@ -130,6 +130,11 @@ fun AndroidIconWithRoundedImageBackground() {
         }
   ...
 ```
- 
+
+### ScreenShoot: Medium Phone API 36.0 - Mensagem de erro de autenticação (Modo Retrato e Paisagem)
+<img width="256" alt="image" src="https://github.com/user-attachments/assets/ec4faf53-81ce-4534-9753-761a7d9c9340" />
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/c41c1baa-0c75-4c97-a305-06296ab391e6" />
+
+
 
  
