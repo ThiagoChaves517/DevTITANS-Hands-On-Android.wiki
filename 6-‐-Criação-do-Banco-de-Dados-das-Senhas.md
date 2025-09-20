@@ -45,3 +45,21 @@ data class PasswordInfo(
 
 fun PasswordInfo.toPassword() = Password(id, name, login, password, notes)
 
+
+## 2. `PasswordDao` (DAO)
+
+**O que foi feito:**  
+- Criada a classe `PasswordDao` estendendo `BaseDao<Password>`.  
+- Função `getAllPasswords()` retorna um `Flow<List<Password>>` com todos os registros da tabela.  
+- Função `getPasswordById()` retorna um único `Password?` com base no `id`.  
+
+**Código:**
+```kotlin
+@Dao
+abstract class PasswordDao : BaseDao<Password> {
+    @Query("SELECT * FROM passwords")
+    abstract fun getAllPasswords(): Flow<List<Password>>
+
+    @Query("SELECT * FROM passwords WHERE id = :id")
+    abstract fun getPasswordById(id: Int): Password?
+}
