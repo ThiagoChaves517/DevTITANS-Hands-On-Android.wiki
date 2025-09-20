@@ -64,6 +64,72 @@ Foi adicionado o recurso de autenticação por login e senha na view. As regras 
     }
 }
 ```
+
+#### Código: `MyCustomComposable.kt`
+```kotlin
+  ...
+
+@Composable
+fun CustomSnackbarHost(snackbarHostState: SnackbarHostState) {
+    SnackbarHost(snackbarHostState) { data ->
+        Snackbar(
+            containerColor = MaterialTheme.colorScheme.errorContainer,
+            contentColor = MaterialTheme.colorScheme.onErrorContainer,
+            modifier = Modifier
+                .padding(vertical = 16.dp)
+                .alpha(0.9f)
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth(),
+                horizontalArrangement = Arrangement.Center,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                AndroidIconWithRoundedImageBackground()
+                Text(
+                    text = data.visuals.message,
+                    modifier = Modifier
+                        .padding(start = 8.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+fun AndroidIconWithRoundedImageBackground() {
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier
+            .size(52.dp)
+    ) {
+        Image(
+            painter = painterResource(id = R.drawable.ic_launcher_background),
+            contentDescription = "Imagem de fundo",
+            modifier = Modifier
+                .size(52.dp)
+                .clip(shape = RoundedCornerShape(6.dp))
+        )
+        Icon(
+            imageVector = Icons.Default.Android,
+            contentDescription = "Ícone do Android",
+            tint = MaterialTheme.colorScheme.onErrorContainer,
+            modifier = Modifier.size(36.dp)
+        )
+    }
+}   
+```
+
+#### Código: `PlainTextApp.kt`
+```kotlin
+  ...
+        // Construtor de rotas para a tela de Lista de senhas
+        // Screen.List: Objeto serializável que associa uma rota a um Composable.
+        composable<Screen.List> {
+            ListView()
+        }
+  ...
+```
  
 
  
