@@ -140,8 +140,8 @@ fun AddNewPasswordScreen(
 
 
 ### Código: `AddNewPasswordPreview: PreviewUI (Modo Retrato e Paisagem)`
-<img width="230" height="600" alt="image" src="https://github.com/user-attachments/assets/36c199bb-091e-4fa2-a7b4-98f327ae2d4f" />
-<img width="501,5" height="667" alt="image" src="https://github.com/user-attachments/assets/430f0f2f-700a-4f1d-9e46-aa17fac96d04" />
+<img width="230" height="600" alt="image" src="https://github.com/user-attachments/assets/12245f56-3da1-4217-8b6b-533cd35a3d40" />
+<img width="501,5" height="667" alt="image" src="https://github.com/user-attachments/assets/a216a744-478e-4364-824f-5e759165aae1" />
 
 
 
