@@ -60,7 +60,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 * _**[7 - EditList Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/7-%E2%80%90-EditList-Composable)**_: 
   * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
-* _**6.2 - List Navegação**_: 
+* _**[6.2 - List Navegação](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/6.2-%E2%80%90-List-Navega%C3%A7%C3%A3o)**_: 
   * Adicione as entradas correspondentes para a tela List no NavHost.
   * Adicione o objeto que representa o destino para List na estrutura Screen (AppState)
   * Adicione a função de navegação para o destino List (AppState)
